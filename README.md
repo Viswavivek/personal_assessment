@@ -1,0 +1,1 @@
+Assessment app with shadcn-like UI components. Run backend (uvicorn) and frontend (next dev).
